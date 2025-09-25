@@ -2,7 +2,7 @@
 
 ## 项目概述
 
-基于 `docs/plan.md` 文档，本项目需要实现一个完整的 MCP (Model Context Protocol) SSE 服务端，包含 FastAPI 服务端实现、容器化部署、测试验证和 Claude CLI 配置等功能。
+基于 `docs/01-planning/implementation-plan.md` 文档，本项目需要实现一个完整的 MCP (Model Context Protocol) SSE 服务端，包含 FastAPI 服务端实现、容器化部署、测试验证和 Claude CLI 配置等功能。
 
 ## 项目现状分析
 

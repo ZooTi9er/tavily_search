@@ -100,9 +100,20 @@ tavily_search/
 │   ├── test_sse.sh         # SSE 测试脚本
 │   └── test_integration.sh # 集成测试脚本
 ├── docs/                   # 文档
-│   ├── plan.md             # 项目计划
-│   ├── work_summary.md     # 工作总结
-│   └── test_report.md      # 测试报告
+│   ├── 01-planning/       # 项目规划
+│   │   ├── product-requirements.md
+│   │   ├── implementation-plan.md
+│   │   └── task-breakdown.md
+│   ├── 02-research/       # 技术研究
+│   │   └── mcp-protocol-analysis.md
+│   ├── 03-testing/        # 测试文档
+│   │   ├── curl-test-plan.md
+│   │   └── test-report.md
+│   ├── 04-tracking/       # 项目跟踪
+│   │   └── project-tasks.md
+│   └── 05-archives/       # 归档文档
+│       └── work-summary.md
+├── discuss/                # 讨论文档
 ├── logs/                   # 日志目录
 ├── Dockerfile
 ├── docker-compose.yml
@@ -289,7 +300,7 @@ pytest --cov=app --cov-report=html
 
 - 项目维护者: [your-email@example.com](mailto:your-email@example.com)
 - 问题反馈: [GitHub Issues](https://github.com/yourusername/tavily-search/issues)
-- 项目文档: [项目文档](docs/)
+- 项目文档: [项目文档](docs/01-planning/)
 
 ## 更新日志
 
@@ -302,5 +313,6 @@ pytest --cov=app --cov-report=html
 
 ---
 
-**项目状态**: ✅ 开发完成  
-**最后更新**: 2025-08-28
+**项目状态**: ✅ 开发完成
+**最后更新**: 2025-09-25
+**文档重组**: 文档结构已优化，移除重复内容，按类型分类存储

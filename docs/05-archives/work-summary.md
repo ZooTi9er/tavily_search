@@ -4,12 +4,12 @@
 
 **项目名称**: MCP SSE 服务端实现  
 **项目周期**: 2025-08-28 至 2025-08-28  
-**项目目标**: 根据 `docs/plan.md` 文档，实现一个完整的 MCP (Model Context Protocol) SSE 服务端，包含 FastAPI 服务端实现、容器化部署、测试验证和 Claude CLI 配置等功能。
+**项目目标**: 根据 `docs/01-planning/implementation-plan.md` 文档，实现一个完整的 MCP (Model Context Protocol) SSE 服务端，包含 FastAPI 服务端实现、容器化部署、测试验证和 Claude CLI 配置等功能。
 
 ## 工作背景
 
 ### 原始需求
-基于 `docs/plan.md` 文档，需要实现一个支持以下功能的 MCP 服务端：
+基于 `docs/01-planning/implementation-plan.md` 文档，需要实现一个支持以下功能的 MCP 服务端：
 1. **FastAPI SSE 服务端**: 支持流式响应和 API 认证
 2. **Tavily API 集成**: 作为后端搜索服务
 3. **容器化部署**: 支持 Docker 和 Docker Compose
@@ -328,7 +328,7 @@ tavily_search/
 
 ## 结论
 
-本项目成功实现了基于 `docs/plan.md` 的完整 MCP SSE 服务端，包括所有核心功能、容器化部署、测试验证和文档。项目采用了现代化的技术栈和最佳实践，确保了代码质量、性能和可维护性。
+本项目成功实现了基于 `docs/01-planning/implementation-plan.md` 的完整 MCP SSE 服务端，包括所有核心功能、容器化部署、测试验证和文档。项目采用了现代化的技术栈和最佳实践，确保了代码质量、性能和可维护性。
 
 ### 主要成就:
 1. ✅ 完整实现了所有功能需求
